@@ -1,0 +1,6 @@
+@WebBuilders.SIRAN.Platform_HostAddress = http://localhost:5034
+
+GET {{WebBuilders.SIRAN.Platform_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
