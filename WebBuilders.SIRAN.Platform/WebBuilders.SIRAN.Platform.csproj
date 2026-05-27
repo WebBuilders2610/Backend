@@ -12,6 +12,11 @@
 
     <ItemGroup>
       <Folder Include="Controllers\" />
+      <Folder Include="Shared\Application\Patterns\" />
+      <Folder Include="Shared\Domain\Model\" />
+      <Folder Include="Shared\Domain\Repositories\" />
+      <Folder Include="Shared\Infrastructure\Interfaces\ASP\Configuration\" />
+      <Folder Include="Shared\Infrastructure\Interfaces\Persistence\EFC\" />
     </ItemGroup>
 
 </Project>
